@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shexa.link | لینکی هەموو سۆشیاڵەکانم</title>
+    <!-- ئایکۆنەکانی Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle at top, #1a1a1a, #0d0d0d);
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* بەشی پرۆفایل */
+        .profile {
+            margin-top: 40px;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        .profile img {
+            width: 125px;
+            height: 125px;
+            border-radius: 50%;
+            border: 3px solid #FFD700;
+            object-fit: cover;
+            box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin: 10px 0;
+            letter-spacing: 1px;
+        }
+
+        .bio {
+            color: #aaa;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+        /* کۆنتێنەری لینکەکان */
+        .links-container {
+            width: 90%;
+            max-width: 400px;
+        }
+
+        .link {
+            display: flex;
+            align-items: center;
+            background: #1f1f1f;
+            margin-bottom: 15px;
+            padding: 15px 20px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            font-weight: 500;
+            transition: 0.3s;
+            border: 1px solid rgba(255, 215, 0, 0.1);
+        }
+
+        /* شێوازی جوولە کاتێک ماوس دەچێتە سەر لینکەکە */
+        .link:hover {
+            background: #FFD700;
+            color: black;
+            transform: scale(1.03);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+
+        .link i {
+            margin-left: 15px; /* بۆ لای ڕاست چونکە ئاڕاستەی نووسین کوردییە */
+            font-size: 22px;
+            width: 30px;
+        }
+
+        .link span {
+            flex-grow: 1;
+            text-align: center;
+        }
+
+        /* فووتەر */
+        .footer {
+            margin-top: auto;
+            margin-bottom: 20px;
+            color: #666;
+            font-size: 13px;
+        }
+
+        /* ئەنیمەیشنی هاتنە ناوەوە */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="profile">
+    <!-- وێنەکەت لێرە دابنێ -->
+    <img src="https://i.imgur.com/REPLACE.jpg" alt="Shexa">
+    <h1>Shexa</h1>
+    <div class="bio">لە هەموو سۆشیاڵەکان لەگەڵم بن 🔥</div>
+</div>
+
+<div class="links-container">
+    <a class="link" href="https://snapchat.com/t/ctHD18rJ" target="_blank">
+        <i class="fab fa-snapchat"></i> <span>سناپچات</span>
+    </a>
+
+    <a class="link" href="https://www.instagram.com/shrxa7oka?igsh=NjFsZHNibHBvNWFs&utm_source=qr" target="_blank">
+        <i class="fab fa-instagram"></i> <span>ئینستاگرام</span>
+    </a>
+
+    <a class="link" href="https://www.tiktok.com/@shexa.com?_r=1&_t=ZS-95370EYPvnx" target="_blank">
+        <i class="fab fa-tiktok"></i> <span>تیکتۆک</span>
+    </a>
+
+    <a class="link" href="https://youtube.com/@shex_ahamd?si=vWwofLNVzQy_kl1g" target="_blank">
+        <i class="fab fa-youtube"></i> <span>یوتیوب</span>
+    </a>
+
+    <a class="link" href="https://www.facebook.com/share/1AuSxUbbvD/?mibextid=wwXIfr" target="_blank">
+        <i class="fab fa-facebook"></i> <span>فەیسبووک</span>
+    </a>
+</div>
+
+<div class="footer">
+    مافی پارێزراوە © ٢٠٢٦ Shexa.link
+</div>
+
+</body>
+</html>
